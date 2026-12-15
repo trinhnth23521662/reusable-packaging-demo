@@ -1,0 +1,23 @@
+{
+  "data": "data/main_s42",
+  "demand_source": "oracle",
+  "solver": "ortools",
+  "time_limit": 10.0,
+  "cap": 40,
+  "theta": 0.1,
+  "max_vehicles": 20,
+  "round": "round",
+  "demand_scale": 1.5,
+  "carry_backlog": false,
+  "max_days": 3,
+  "first_solution": "PATH_CHEAPEST_ARC",
+  "fixed_cost_km": 0.0,
+  "tag": "oracle_x1.5",
+  "cap_eff": 36,
+  "cap_exec": 40,
+  "days": [
+    "2026-05-25",
+    "2026-05-26",
+    "2026-05-27"
+  ]
+}

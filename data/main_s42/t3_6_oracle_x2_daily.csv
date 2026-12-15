@@ -1,0 +1,4 @@
+date,valid,n_vehicles,distance_km,solve_time_s,delivery_total,planned_pickup,actual_pickup,collected,unserved,n_routes_overflow,backlog_start,backlog_end,pickup_util,delivery_util,km_per_tote_collected
+2026-05-25,True,10,525.514,10.1,284,290,290,290,0,0,0,0,0.725,0.71,1.8121
+2026-05-26,True,12,539.7268,10.04,284,390,390,390,0,0,0,0,0.8125,0.5917,1.3839
+2026-05-27,True,13,535.1694,10.021,284,422,422,422,0,0,0,0,0.8115,0.5462,1.2682
